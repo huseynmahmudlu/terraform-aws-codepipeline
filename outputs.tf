@@ -1,14 +1,14 @@
 output "vpc_id" {
-  description = "Yaradilan VPC ID"
-  value       = aws_vpc.lab5_vpc.id
+  description = "ID of the VPC"
+  value       = aws_vpc.main.id
 }
 
 output "subnet_id" {
-  description = "Yaradilan Subnet ID"
-  value       = aws_subnet.lab5_subnet.id
+  description = "ID of the public subnet"
+  value       = aws_subnet.public.id
 }
 
 output "security_group_id" {
-  description = "Yaradilan Security Group ID"
-  value       = aws_security_group.lab5_sg.id
+  description = "ID of the web security group"
+  value       = aws_security_group.web.id
 }
